@@ -1,16 +1,27 @@
-## Hi there 👋
+# Vineet Tumuluri
 
-<!--
-**vinetum/vinetum** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science undergraduate at The University of Texas at Austin.
 
-Here are some ideas to get you started:
+I'm interested in applied AI, software engineering, and sustainable computing. I'm building projects that connect computer science with real-world infrastructure problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+### AquaCompute | Water-aware AI workload scheduling
+
+An interactive simulation platform exploring how workload placement affects water consumption, energy use, carbon emissions, and latency across eight synthetic data centers.
+
+- Compares locality-first, water-aware, and multi-objective scheduling policies.
+- Supports reproducible experiments, capacity and deadline constraints, job-level explanations, and JSON/CSV exports.
+- Uses completed-job parity checks to avoid misleading environmental comparisons.
+
+**Project stack:** Python, FastAPI, React, TypeScript, CSS, Docker, GitHub Actions.
+
+[Live demo](https://aquacompute-demo.onrender.com/) · [Source code and methodology](https://github.com/vinetum/aquacompute-public)
+
+## Currently learning
+
+Java, Python, data structures and algorithms, full-stack development, and applied AI.
+
+## Opportunities
+
+Interested in software engineering and applied AI internships for Summer 2027.
